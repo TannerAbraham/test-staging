@@ -1,0 +1,444 @@
+# Loco Gettext template
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: BNE Landing Page\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2017-12-03 18:31-0800\n"
+"POT-Revision-Date: Mon Oct 05 2015 12:10:44 GMT-0700 (PDT)\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-Basepath: ../../../../../../../../../../Volumes/Macintosh HD/Users/kerry/"
+"Local Sites/bne-plugins/app/public/wp-content/plugins/bne-flyout\n"
+"X-Poedit-KeywordsList: _:1;gettext:1;dgettext:2;ngettext:1,2;dngettext:2,3;__:1;"
+"_e:1;_c:1;_n:1,2;_n_noop:1,2;_nc:1,2;__ngettext:1,2;__ngettext_noop:1,2;_x:1,2c;"
+"_ex:1,2c;_nx:1,2,4c;_nx_noop:1,2,3c;_n_js:1,2;_nx_js:1,2,3c;esc_attr__:1;"
+"esc_html__:1;esc_attr_e:1;esc_html_e:1;esc_attr_x:1,2c;esc_html_x:1,2c;"
+"comments_number_link:2,3;t:1;st:1;trans:1;transChoice:1,2\n"
+"X-Generator: Poedit 2.0.4\n"
+"X-Poedit-SearchPath-0: includes/flyout-output.php\n"
+"X-Poedit-SearchPath-1: includes/cpt.php\n"
+"X-Poedit-SearchPath-2: includes/flyout-styles.php\n"
+"X-Poedit-SearchPath-3: bne-flyout.php\n"
+"X-Poedit-SearchPath-4: includes/lib/bne-cpt.php\n"
+
+#: includes/cpt.php:43
+msgid "Flyout"
+msgstr ""
+
+#: includes/cpt.php:44 includes/cpt.php:47
+msgid "Flyouts"
+msgstr ""
+
+#: includes/cpt.php:96
+msgid "Classname"
+msgstr ""
+
+#: includes/cpt.php:148
+msgid "Flyout Content"
+msgstr ""
+
+#: includes/cpt.php:155
+msgid "Custom Menu"
+msgstr ""
+
+#: includes/cpt.php:156
+msgid "Add an available custom menu (Appearance > Menus) to this Flyout."
+msgstr ""
+
+#: includes/cpt.php:167
+msgid "Content Order"
+msgstr ""
+
+#: includes/cpt.php:168
+msgid "If using a custom menu and content, which order should they be?"
+msgstr ""
+
+#: includes/cpt.php:173
+msgid "Content then Menu"
+msgstr ""
+
+#: includes/cpt.php:174
+msgid "Menu then Content"
+msgstr ""
+
+#: includes/cpt.php:192
+msgid "Flyout Styles"
+msgstr ""
+
+#: includes/cpt.php:199
+msgid "Headings"
+msgstr ""
+
+#: includes/cpt.php:200
+msgid "Sets the color for headers (h1-h6) within the Flyout container."
+msgstr ""
+
+#: includes/cpt.php:208
+msgid "Body Text"
+msgstr ""
+
+#: includes/cpt.php:209
+msgid "Sets the general font color within the Flyout container."
+msgstr ""
+
+#: includes/cpt.php:217
+msgid "Links"
+msgstr ""
+
+#: includes/cpt.php:218
+msgid "Sets the color for links within the Flyout container."
+msgstr ""
+
+#: includes/cpt.php:226
+msgid "Background Color"
+msgstr ""
+
+#: includes/cpt.php:227
+msgid ""
+"Sets a background color to the Flyout container. You can combine this with a "
+"repeated semi-transparent background image."
+msgstr ""
+
+#: includes/cpt.php:238
+msgid "Background Image"
+msgstr ""
+
+#: includes/cpt.php:239
+msgid "Sets a background image to the Flyout container."
+msgstr ""
+
+#: includes/cpt.php:244 includes/cpt.php:473
+msgid "Select Image"
+msgstr ""
+
+#: includes/cpt.php:250
+msgid "Background Image Repeat"
+msgstr ""
+
+#: includes/cpt.php:251
+msgid ""
+"Sets the image repeat pattern. By selecting \"No-Repeat\" the background image "
+"will fill (cover) the entire Flyout; therefore, use an image size that best fits "
+"your desired Flyout size."
+msgstr ""
+
+#: includes/cpt.php:256
+msgid "No Repeat"
+msgstr ""
+
+#: includes/cpt.php:257
+msgid "Repeat Horizontally"
+msgstr ""
+
+#: includes/cpt.php:258
+msgid "Repeat Vertically"
+msgstr ""
+
+#: includes/cpt.php:259
+msgid "Repeat All"
+msgstr ""
+
+#: includes/cpt.php:265
+msgid "Background Image Position"
+msgstr ""
+
+#: includes/cpt.php:266
+msgid "Sets the image position within the Flyout container."
+msgstr ""
+
+#: includes/cpt.php:271
+msgid "Left Top"
+msgstr ""
+
+#: includes/cpt.php:272
+msgid "Left Center"
+msgstr ""
+
+#: includes/cpt.php:273
+msgid "Left Bottom"
+msgstr ""
+
+#: includes/cpt.php:274
+msgid "Right Top"
+msgstr ""
+
+#: includes/cpt.php:275
+msgid "Right Center"
+msgstr ""
+
+#: includes/cpt.php:276
+msgid "Right Bottom"
+msgstr ""
+
+#: includes/cpt.php:277
+msgid "Center Top"
+msgstr ""
+
+#: includes/cpt.php:278
+msgid "Center Center"
+msgstr ""
+
+#: includes/cpt.php:279
+msgid "Center Bottom"
+msgstr ""
+
+#: includes/cpt.php:295
+msgid "Flyout Settings"
+msgstr ""
+
+#: includes/cpt.php:304 includes/cpt.php:407
+msgid "Location"
+msgstr ""
+
+#: includes/cpt.php:305
+msgid "Choose the window side to \"flyout\" your content from."
+msgstr ""
+
+#: includes/cpt.php:306
+msgid "Flyout Location"
+msgstr ""
+
+#: includes/cpt.php:311 includes/cpt.php:414
+msgid "Left Side"
+msgstr ""
+
+#: includes/cpt.php:312 includes/cpt.php:415
+msgid "Right Side"
+msgstr ""
+
+#: includes/cpt.php:313 includes/cpt.php:416
+msgid "Top Side"
+msgstr ""
+
+#: includes/cpt.php:314 includes/cpt.php:417
+msgid "Bottom Side"
+msgstr ""
+
+#: includes/cpt.php:320
+msgid "Size"
+msgstr ""
+
+#: includes/cpt.php:321
+msgid ""
+"Sets the size of the Flyout container in pixels (px). This will be the width for "
+"left and right Flyout locations, and the height for top and bottom Flyout "
+"locations. The Flyout will automatically adjust if the screen size is smaller "
+"than the Flyout container."
+msgstr ""
+
+#: includes/cpt.php:331
+msgid "Displacement"
+msgstr ""
+
+#: includes/cpt.php:332
+msgid ""
+"Specify how the page content reacts to the Flyout appearing. You can either \"Push"
+"\" the page content out of the way, or you can \"Slide\" over the content."
+msgstr ""
+
+#: includes/cpt.php:337
+msgid "Push Content (default)"
+msgstr ""
+
+#: includes/cpt.php:338
+msgid "Slide Over Content"
+msgstr ""
+
+#: includes/cpt.php:345
+msgid "Page Restrictions"
+msgstr ""
+
+#: includes/cpt.php:346
+msgid ""
+"Restrict this Flyout to <strong><u>only be available</u></strong> on certain "
+"<strong><u>pages</u></strong> within your website. To extend to other post types "
+"and conditional logic, see the support docs."
+msgstr ""
+
+#: includes/cpt.php:352
+msgid "Select Pages"
+msgstr ""
+
+#: includes/cpt.php:360
+msgid "User Role Restrictions"
+msgstr ""
+
+#: includes/cpt.php:361
+msgid ""
+"Restrict this Flyout to <strong><u>only be available</u></strong> on certain "
+"<strong><u>user roles</u></strong> within your website. To extend to other "
+"conditional logic, see the support docs."
+msgstr ""
+
+#: includes/cpt.php:367
+msgid "Select User"
+msgstr ""
+
+#: includes/cpt.php:383
+msgid "Trigger Settings"
+msgstr ""
+
+#: includes/cpt.php:391
+msgid "Type"
+msgstr ""
+
+#: includes/cpt.php:392
+msgid ""
+"By default, the only way to expose a Flyout is to click on a trigger button or "
+"image used on the side of the browser window. However, you can control this: just "
+"add the trigger classname for this Flyout to any element on your page (link, "
+"button, image). Then that element becomes the trigger for this flyout."
+"<br><br><strong>Note:</strong> Choosing \"Hide\" will not show the trigger on the "
+"side of the browser window at all, but will allow the Flyout to be triggered from "
+"a custom page element using a classname."
+msgstr ""
+
+#: includes/cpt.php:393
+msgid "Trigger Type"
+msgstr ""
+
+#: includes/cpt.php:398
+msgid "Button"
+msgstr ""
+
+#: includes/cpt.php:399
+msgid "Image"
+msgstr ""
+
+#: includes/cpt.php:400
+msgid "Hide"
+msgstr ""
+
+#: includes/cpt.php:408
+msgid ""
+"Set the location of the Flyout trigger.<br><br><strong>Note:</strong> It's "
+"usually best, for the user, for this to match the same side as the Flyout "
+"Location."
+msgstr ""
+
+#: includes/cpt.php:409
+msgid "Trigger Location"
+msgstr ""
+
+#: includes/cpt.php:433
+msgid "Position"
+msgstr ""
+
+#: includes/cpt.php:434
+msgid ""
+"Enter a numerical value including a css unit such as \"px\", \"%\", or \"em\". "
+"Example: \"40%\" or \"150px\". The default unit is \"%\".<br><br>- <strong>Left/"
+"Right Trigger Location:</strong> If the trigger is located on either the left or "
+"right side, this will be the value from the <strong><u>top</u></strong> of the "
+"window.<br> - <strong>Top/bottom Trigger Location:</strong> If the trigger is "
+"located on the top or bottom side, this will be the value from the "
+"<strong><u>left</u></strong> of the browser window."
+msgstr ""
+
+#: includes/cpt.php:443
+msgid "Button Label"
+msgstr ""
+
+#: includes/cpt.php:444
+msgid ""
+"This is the text used for the button label. The following tags are allowed: &lt;"
+"i>, &lt;span>, &lt;br>, and &lt;em>."
+msgstr ""
+
+#: includes/cpt.php:454
+msgid "Button Color"
+msgstr ""
+
+#: includes/cpt.php:455
+msgid "The background color for the button."
+msgstr ""
+
+#: includes/cpt.php:467
+msgid "Button Image"
+msgstr ""
+
+#: includes/cpt.php:468
+msgid ""
+"Choose an image to represent the flyout trigger. For best results, use an image "
+"that is already sized for your needs. Left and Right image trigger locations have "
+"a max-width of 200px to help prevent covering too much of your content."
+msgstr ""
+
+#: includes/cpt.php:480
+msgid "Page Link"
+msgstr ""
+
+#: includes/cpt.php:481
+msgid ""
+"Override this trigger to open another page instead of opening a Flyout. Leave "
+"blank to open a Flyout normally."
+msgstr ""
+
+#: includes/cpt.php:493
+msgid "Page Target"
+msgstr ""
+
+#: includes/cpt.php:494
+msgid "How should the trigger open the page?"
+msgstr ""
+
+#: includes/cpt.php:498
+msgid "Open in the same window"
+msgstr ""
+
+#: includes/cpt.php:499
+msgid "Open in a new Window"
+msgstr ""
+
+#: includes/cpt.php:506
+msgid "Responsive Visibility"
+msgstr ""
+
+#: includes/cpt.php:507
+msgid ""
+"Select any responsive class you'd like to hide this trigger on. This is optional, "
+"but can be utilized to deliver different Flyouts to different devices. Also "
+"useful to simply hide the trigger for small screens so that they don't take up as "
+"much space."
+msgstr ""
+
+#: includes/cpt.php:512
+msgid "Hide on Standard Resolutions ( > 768px)"
+msgstr ""
+
+#: includes/cpt.php:513
+msgid "Hide on Tablets ( 481px to 767px )"
+msgstr ""
+
+#: includes/cpt.php:514
+msgid "Hide on Mobile Devices ( 0 < 480px )"
+msgstr ""
+
+#: includes/cpt.php:531
+msgid "Flyout Trigger Class"
+msgstr ""
+
+#: includes/cpt.php:538
+msgid ""
+"This class allows you use any html element (link, image, menu item, etc) on your "
+"page to trigger this flyout."
+msgstr ""
+
+#: includes/cpt.php:539
+msgid "Trigger Class"
+msgstr ""
+
+#: includes/cpt.php:540
+msgid "Example"
+msgstr ""
+
+#: includes/cpt.php:722
+msgid "Non Users (Not Logged In)"
+msgstr ""
